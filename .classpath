@@ -36,5 +36,12 @@
 			<attribute name="maven.pomderived" value="true"/>
 		</attributes>
 	</classpathentry>
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+=======
+	<classpathentry kind="con" path="org.testng.TESTNG_CONTAINER"/>
+>>>>>>> branch 'master' of https://github.com/rohitghoshmon9189/SauceE43.git
+>>>>>>> branch 'master' of https://github.com/rohitghoshmon9189/SauceE43.git
 	<classpathentry kind="output" path="target/classes"/>
 </classpath>
